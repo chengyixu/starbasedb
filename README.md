@@ -283,3 +283,8 @@ curl --location 'https://starbasedb.YOUR-ID-HERE.workers.dev/import/dump' \
 <p>
   <img align="left" src="https://contributors-img.web.app/image?repo=brayden/starbasedb" alt="Contributors"/>
 </p>
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
